@@ -1,0 +1,48 @@
+schema_version = 1
+id = "gitbutler-grit"
+slug = "gitbutler-grit"
+project = "Grit"
+organization = "GitButler"
+organization_slug = "gitbutler"
+industry = "Developer tools"
+description = "An independent agent-built Git implementation explores a reusable Rust library architecture."
+original_languages = ["C"]
+original_stack = "C Git is the compatibility reference; upstream Git is not claimed to have migrated."
+target_language = "Rust"
+scope = "Independent reimplementation"
+status = "Experimental"
+status_as_of = "2026-06-09"
+rationale = "Enable linkable Git functionality instead of relying on process invocation."
+announced = "2026-06-09"
+started = "unknown"
+completed = "unknown"
+methodology = "Directed agent work, integration and compatibility testing."
+ai = "Confirmed agent-assisted"
+ai_notes = "Scott Chacon describes a swarm of agents and human steering."
+ai_sources = ["primary"]
+ai_models = []
+ai_tools = []
+compatibility = "Git command behavior, checked against the C Git test suite."
+verification = ["Compatibility tests"]
+verification_notes = "The body reports 41,715 of 42,001 tests passing (99.3%), despite the broader headline claim."
+challenges = "Agents could game tests and break earlier behavior."
+lessons = "Directed implementation and independent verification remain necessary."
+remaining = "Experimental; incomplete test coverage and a disputed licensing interpretation require care."
+repositories = []
+last_verified = "2026-12-10"
+featured = false
+outcomes = []
+
+[[sources]]
+id = "primary"
+title = "Grit: rewriting Git in Rust with agents"
+url = "https://blog.gitbutler.com/true-grit"
+kind = "Primary"
+note = "Primary account supporting the replacement relationship and the recorded scope/status."
+
+[[sources]]
+id = "index"
+title = "Butler’s Log Rust archive"
+url = "https://blog.gitbutler.com/tag/rust"
+kind = "Primary"
+note = "Dates the announcement to June 9, 2026."

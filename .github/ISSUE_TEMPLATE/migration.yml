@@ -1,0 +1,23 @@
+name: Submit a migration
+description: Suggest a sourced Rust migration or reimplementation
+labels: [research]
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project and organization
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed, and what was replaced?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Primary sources and claims they support
+      description: Include URLs, status evidence, dates and qualifications. AI involvement requires explicit evidence.
+    validations:
+      required: true

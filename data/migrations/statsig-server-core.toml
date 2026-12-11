@@ -1,0 +1,47 @@
+schema_version = 1
+id = "statsig-server-core"
+slug = "statsig-server-core"
+project = "Server Core SDKs"
+organization = "Statsig"
+organization_slug = "statsig"
+industry = "Developer tools"
+description = "Several server SDK implementations move toward one shared Rust core."
+original_languages = ["Java", "JavaScript", "Elixir", "Python", "Rust"]
+original_stack = "Separate Java, Node, Elixir, Rust and Python SDK implementations."
+target_language = "Rust"
+scope = "Successor implementation"
+status = "Completed"
+status_as_of = "2025-04-09"
+rationale = "Reduce duplicated SDK maintenance and improve evaluation efficiency."
+announced = "2025-04-09"
+started = "unknown"
+completed = "unknown"
+methodology = "Share an optimized Rust library across language-specific SDKs."
+ai = "Unknown"
+ai_notes = "The cited source does not establish whether AI was used."
+ai_sources = []
+ai_models = []
+ai_tools = []
+compatibility = "Unknown."
+verification = ["Unknown"]
+verification_notes = "Unknown. The short announcement does not provide a detailed verification protocol."
+challenges = "Existing SDK users must plan their own transition."
+lessons = "A shared core changes the maintenance model as well as implementation language."
+remaining = "Legacy SDK deprecation dates were not set in this announcement."
+repositories = []
+last_verified = "2026-12-10"
+featured = false
+
+[[sources]]
+id = "primary"
+title = "Introducing Statsig Server Core v0.1.0"
+url = "https://www.statsig.com/blog/introducing-statsig-server-core-v0-1-0"
+kind = "Primary"
+note = "Primary account supporting the replacement relationship and the recorded scope/status."
+
+[[outcomes]]
+category = "Performance"
+description = "Up to 5× faster evaluation claimed."
+evidence = "Reported claim"
+context = "Announcement does not provide enough workload detail for a controlled comparison."
+sources = ["primary"]

@@ -1,0 +1,5 @@
+<div class="records">
+{% for r in records %}
+<article class="record" data-slug="{{ r.slug }}"><div class="record-date"><span>{{ r.year() }}</span><small>{{ r.announced }}</small></div><div class="record-main"><div class="record-top"><a class="org" href="/organizations/{{ r.organization_slug }}">{{ r.organization }}</a><span class="badge">{{ r.status }}</span></div><h3><a href="/migrations/{{ r.slug }}">{{ r.project }} <span aria-hidden="true">↗</span></a></h3><p>{{ r.description }}</p><div class="metadata"><span>{{ r.languages() }} → Rust</span><span>{{ r.scope }}</span><span>{{ r.ai }}</span></div></div></article>
+{% else %}<div class="empty"><h2>No matching records</h2><p>Try fewer filters. Absence from this dataset is not evidence that a migration did not happen.</p><a href="/migrations">Clear filters</a></div>{% endfor %}
+</div>

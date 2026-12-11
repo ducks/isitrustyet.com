@@ -1,0 +1,47 @@
+schema_version = 1
+id = "grab-counter"
+slug = "grab-counter"
+project = "Counter Service"
+organization = "Grab"
+organization_slug = "grab"
+industry = "Mobility"
+description = "Grab rewrote a high-throughput Go microservice to reduce infrastructure costs."
+original_languages = ["Go"]
+original_stack = "Go counter microservice in the Integrity Data Platform."
+target_language = "Rust"
+scope = "Complete rewrite"
+status = "Production"
+status_as_of = "2025-06-20"
+rationale = "Evaluate the return on a resource-efficiency rewrite."
+announced = "2025-06-20"
+started = "unknown"
+completed = "unknown"
+methodology = "Select a high-QPS service and assess migration economics."
+ai = "Unknown"
+ai_notes = "The cited source does not establish whether AI was used."
+ai_sources = []
+ai_models = []
+ai_tools = []
+compatibility = "Unknown."
+verification = ["Production observations"]
+verification_notes = "The engineering account reports cost and performance observations."
+challenges = "Legacy behavior and edge cases can be reintroduced during a rewrite."
+lessons = "Language preference alone is insufficient business justification."
+remaining = "This is one service, not a company-wide Go replacement."
+repositories = []
+last_verified = "2026-12-10"
+featured = false
+
+[[sources]]
+id = "primary"
+title = "Counter Service: How we rewrote it in Rust"
+url = "https://engineering.grab.com/counter-service-how-we-rewrote-it-in-rust"
+kind = "Primary"
+note = "Primary account supporting the replacement relationship and the recorded scope/status."
+
+[[outcomes]]
+category = "Infrastructure cost"
+description = "70% infrastructure savings at similar performance, according to Grab."
+evidence = "Reported measurement"
+context = "Publisher service comparison; does not include a full independent migration-cost analysis."
+sources = ["primary"]

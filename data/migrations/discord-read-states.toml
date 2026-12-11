@@ -1,0 +1,47 @@
+schema_version = 1
+id = "discord-read-states"
+slug = "discord-read-states"
+project = "Read States service"
+organization = "Discord"
+organization_slug = "discord"
+industry = "Communications"
+description = "A latency-sensitive service moved from Go to Rust to eliminate garbage-collection spikes."
+original_languages = ["Go"]
+original_stack = "The Go service tracked read state using an LRU cache and Cassandra persistence."
+target_language = "Rust"
+scope = "Complete rewrite"
+status = "Production"
+status_as_of = "2020-02-04"
+rationale = "Large cache scans caused recurring latency spikes."
+announced = "2020-02-04"
+started = "unknown"
+completed = "unknown"
+methodology = "Translation followed by Rust-specific simplification, profiling and staged rollout."
+ai = "Unknown"
+ai_notes = "The cited source does not establish whether AI was used."
+ai_sources = []
+ai_models = []
+ai_tools = []
+compatibility = "Preserve read-state behavior and persistence."
+verification = ["Load testing", "Canary rollout"]
+verification_notes = "Load tests preceded a single-node canary and fleet rollout."
+challenges = "The canary exposed missing edge cases. Async Rust initially required nightly tooling."
+lessons = "Load testing and a canary exposed problems before fleet deployment."
+remaining = "Later service evolution is not established by this historical source."
+repositories = []
+last_verified = "2026-12-10"
+featured = true
+
+[[sources]]
+id = "primary"
+title = "Why Discord is switching from Go to Rust"
+url = "https://discord.com/blog/why-discord-is-switching-from-go-to-rust"
+kind = "Primary"
+note = "Primary account supporting the replacement relationship and the recorded scope/status."
+
+[[outcomes]]
+category = "Performance"
+description = "The author reports removal of periodic latency spikes."
+evidence = "Reported measurement"
+context = "Read States workload; subsequent cache and memory changes complicate broader comparisons."
+sources = ["primary"]

@@ -1,0 +1,54 @@
+schema_version = 1
+id = "cloudflare-pingora"
+slug = "cloudflare-pingora"
+project = "Pingora origin proxy"
+organization = "Cloudflare"
+organization_slug = "cloudflare"
+industry = "Internet infrastructure"
+description = "A purpose-built Rust proxy succeeded Cloudflare’s NGINX-based origin service."
+original_languages = ["C", "Lua"]
+original_stack = "NGINX with C and Lua extensions served origin traffic."
+target_language = "Rust"
+scope = "Successor implementation"
+status = "Production"
+status_as_of = "2022-09-14"
+rationale = "Improve connection sharing, extensibility and memory safety."
+announced = "2022-09-14"
+started = "unknown"
+completed = "unknown"
+methodology = "Build a new multithreaded proxy architecture rather than translate NGINX."
+ai = "Unknown"
+ai_notes = "The cited source does not establish whether AI was used."
+ai_sources = []
+ai_models = []
+ai_tools = []
+compatibility = "Accommodate real-world, sometimes nonstandard HTTP behavior."
+verification = ["Production observations"]
+verification_notes = "The article compares the services under the same production traffic load."
+challenges = "Internet compatibility required behavior beyond strict protocol implementations."
+lessons = "Architecture and connection reuse matter alongside the implementation language."
+remaining = "This is not evidence that all Cloudflare NGINX usage was replaced."
+repositories = []
+last_verified = "2026-12-10"
+featured = true
+
+[[sources]]
+id = "primary"
+title = "How we built Pingora"
+url = "https://blog.cloudflare.com/how-we-built-pingora-the-proxy-that-connects-cloudflare-to-the-internet/"
+kind = "Primary"
+note = "Primary account supporting the replacement relationship and the recorded scope/status."
+
+[[outcomes]]
+category = "Performance"
+description = "About 70% less CPU consumption."
+evidence = "Reported measurement"
+context = "Publisher comparison with the old origin service under the same traffic load."
+sources = ["primary"]
+
+[[outcomes]]
+category = "Memory"
+description = "About 67% less memory consumption."
+evidence = "Reported measurement"
+context = "Same reported production comparison; not an independent benchmark."
+sources = ["primary"]

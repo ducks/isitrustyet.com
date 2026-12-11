@@ -1,0 +1,48 @@
+schema_version = 1
+id = "confluent-rust-client"
+slug = "confluent-rust-client"
+project = "Kafka Rust client"
+organization = "Confluent"
+organization_slug = "confluent"
+industry = "Data infrastructure"
+description = "A Rust client translates Java behavior and underpins future non-Java clients."
+original_languages = ["Java", "C"]
+original_stack = "Java reference implementation; existing non-Java clients use librdkafka in C."
+target_language = "Rust"
+scope = "Successor implementation"
+status = "Completed"
+status_as_of = "2026-11-24"
+rationale = "Unknown."
+announced = "2026-11-02"
+started = "unknown"
+completed = "unknown"
+methodology = "Human-approved milestones with Actor/Critic agents."
+ai = "Confirmed agent-assisted"
+ai_notes = "Explicit agent workflow."
+ai_sources = ["primary"]
+ai_models = []
+ai_tools = []
+compatibility = "Unknown."
+verification = ["Performance testing", "Compatibility tests"]
+verification_notes = "Workload measurements supplement translated tests."
+challenges = "Cross-language concurrency and error semantics."
+lessons = "Humans retained interface design responsibility."
+remaining = "Derived clients and continuous upstream translation remain ongoing."
+repositories = []
+last_verified = "2026-12-10"
+featured = false
+outcomes = []
+
+[[sources]]
+id = "primary"
+title = "Using Agentic AI to create non-Java Kafka clients"
+url = "https://developer.confluent.io/blog/using-agentic-ai-to-create-non-java-clients/"
+kind = "Primary"
+note = "Describes the revised implementation and GA; distinct from the discarded initial attempt."
+
+[[sources]]
+id = "release"
+title = "Introducing the Confluent Rust Client"
+url = "https://developer.confluent.io/blog/introducing-confluent-rust-client/"
+kind = "Primary"
+note = "November 2, 2026 general availability announcement."

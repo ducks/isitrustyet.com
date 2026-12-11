@@ -1,0 +1,48 @@
+schema_version = 1
+id = "shopify-storefront"
+slug = "shopify-storefront"
+project = "Storefront Renderer"
+organization = "Shopify"
+organization_slug = "shopify"
+industry = "Commerce"
+description = "Shopify replaced its Ruby storefront renderer with Rust using a fleet of engineering agents."
+original_languages = ["Ruby"]
+original_stack = "Ruby request handling around an existing Rust Liquid VM."
+target_language = "Rust"
+scope = "Complete rewrite"
+status = "Production"
+status_as_of = "2026-12-08"
+rationale = "Remove runtime crossings and concurrency limits."
+announced = "2026-12-08"
+started = "unknown"
+completed = "unknown"
+methodology = "Agents implement behavior specifications; reversible routing shifts traffic between renderers."
+ai = "Confirmed agent-assisted"
+ai_notes = "The engineering account explicitly describes a fleet of agents and automated verification."
+ai_sources = ["primary"]
+ai_models = []
+ai_tools = []
+compatibility = "Preserve merchant themes, shopper sessions and existing storefront behavior."
+verification = ["Differential testing", "Production traffic validation"]
+verification_notes = "Automated behavior checks and production traffic comparisons guided rollout."
+challenges = "Dynamic storefront behavior and shared state made parity difficult."
+lessons = "Build the verification loop before scaling agent implementation."
+remaining = "Precise completion day and model identities are not recorded."
+repositories = []
+last_verified = "2026-12-10"
+featured = true
+duration = "90 days (reported)"
+
+[[sources]]
+id = "primary"
+title = "Making the internet faster: Shopify’s Storefront Renderer rewrite"
+url = "https://shopify.engineering/rust"
+kind = "Primary"
+note = "Primary account supporting the replacement relationship and the recorded scope/status."
+
+[[outcomes]]
+category = "Performance"
+description = "Half the CPU utilization and half the median response time, according to Shopify."
+evidence = "Reported measurement"
+context = "Publisher production comparison; not isolated language-only effects."
+sources = ["primary"]

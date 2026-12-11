@@ -1,0 +1,48 @@
+schema_version = 1
+id = "pnpm-rust"
+slug = "pnpm-rust"
+project = "pnpm 12"
+organization = "pnpm"
+organization_slug = "pnpm"
+industry = "Developer tools"
+description = "pnpm released a stable Rust implementation of its package manager."
+original_languages = ["TypeScript"]
+original_stack = "The earlier Node.js/TypeScript package manager is succeeded by the native CLI."
+target_language = "Rust"
+scope = "Complete rewrite"
+status = "Completed"
+status_as_of = "2026-08-26"
+rationale = "Native execution and package-management improvements."
+announced = "2026-08-26"
+started = "unknown"
+completed = "unknown"
+methodology = "A separate major release preserves familiar workflows while documenting differences."
+ai = "Unknown"
+ai_notes = "The cited source does not establish whether AI was used."
+ai_sources = []
+ai_models = []
+ai_tools = []
+compatibility = "Existing package-manager workflows, with explicit breaking changes."
+verification = ["Unknown"]
+verification_notes = "The release establishes availability; detailed migration verification is not established here."
+challenges = "Flag parsing and Git dependency handling have documented changes."
+lessons = "A stable rewrite can still require explicit compatibility guidance."
+remaining = "The announcement says the default npm tag still points to pnpm 11."
+repositories = ["https://github.com/pnpm/pnpm"]
+last_verified = "2026-12-10"
+featured = false
+outcomes = []
+
+[[sources]]
+id = "primary"
+title = "pnpm 12.0"
+url = "https://pnpm.io/blog/releases/12.0"
+kind = "Primary"
+note = "Primary account supporting the replacement relationship and the recorded scope/status."
+
+[[sources]]
+id = "release-index"
+title = "pnpm release index"
+url = "https://pnpm.io/blog?type=releases"
+kind = "Primary"
+note = "Dates pnpm 12.0 to August 26, 2026."

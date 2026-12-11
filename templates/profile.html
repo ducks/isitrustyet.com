@@ -1,0 +1,16 @@
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/migrations">Directory</a> / <a href="/organizations/{{ record.organization_slug }}">{{ record.organization }}</a></nav>
+<article itemscope itemtype="https://schema.org/Article">
+<p class="eyebrow">ENGINEERING CASE STUDY · {{ record.id }}</p><h1 itemprop="headline">{{ record.project }}</h1><p class="lede" itemprop="description">{{ record.description }}</p>
+<div class="metadata">{% for (label,slug) in languages %}{% if label != "Unknown" %}<a href="/languages/{{ slug }}">{{ label }}</a>{% else %}<span>Unknown original language</span>{% endif %}{% endfor %}<span>→ Rust</span><span>{{ record.industry }}</span></div>
+<p class="verification-stamp">Sources reviewed <time itemprop="dateModified" datetime="{{ record.last_verified }}">{{ record.last_verified }}</time> · Status supported as of {{ record.status_as_of }}. Source review is not independent benchmark reproduction.</p>
+<div class="profile-layout"><div class="case-body">
+<section><h2>What changed</h2><p>{{ record.original_stack }}</p></section>
+<section><h2>Why it changed</h2><p>{{ record.rationale }}</p></section>
+<section><h2>How it was implemented</h2><p>{{ record.methodology }}</p><h3>AI involvement</h3><p>{{ record.ai_notes }}</p>{% for source in record.ai_sources %}<a class="evidence-link" href="#source-{{ source }}">Evidence: {{ source }}</a>{% endfor %}</section>
+<section><h2>How correctness was verified</h2><p>{{ record.verification_notes }}</p><h3>Compatibility requirements</h3><p>{{ record.compatibility }}</p></section>
+<section><h2>What improved</h2>{% for o in record.outcomes %}<div class="outcome"><h3>{{ o.category }}</h3><p>{{ o.description }}</p><p class="muted">{{ o.evidence }} · {{ o.context }}</p>{% for source in o.sources %}<a class="evidence-link" href="#source-{{ source }}">Evidence: {{ source }}</a>{% endfor %}</div>{% else %}<p>Unknown. No outcome measurements are recorded. This is not a claim that there were no improvements.</p>{% endfor %}</section>
+<section><h2>Regressions and challenges</h2><p>{{ record.challenges }}</p></section>
+<section><h2>Lessons learned</h2><p>{{ record.lessons }}</p></section>
+<section><h2>What remains incomplete</h2><p>{{ record.remaining }}</p></section>
+<section><h2>Supporting evidence</h2><ol class="sources">{% for s in record.sources %}<li id="source-{{ s.id }}"><span class="badge">{{ s.kind }}</span> <a itemprop="citation" href="{{ s.url }}">{{ s.title }}</a><p>{{ s.note }}</p></li>{% endfor %}</ol><h3>Repositories</h3>{% for repo in record.repositories %}<p><a href="{{ repo }}">{{ repo }}</a></p>{% else %}<p>Unknown or not publicly provided.</p>{% endfor %}</section>
+</div><aside class="facts"><h2>Record details</h2><dl>{% for (label,value) in metadata %}<dt>{{ label }}</dt><dd>{{ value }}</dd>{% endfor %}</dl><p><a href="/methodology">Classification rules →</a></p><p><a href="/data">Download this dataset →</a></p></aside></div></article>

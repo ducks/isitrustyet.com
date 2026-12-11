@@ -1,0 +1,3 @@
+# Explicitly invoked research only; matches become unpublished leads.
+keywords = ["rust", "rewrite", "migration"]
+feeds = ["https://blog.gitbutler.com/rss/"]

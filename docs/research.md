@@ -1,0 +1,59 @@
+# Initial research ledger
+
+Reviewed December 10–11, 2026. Published entries are concise original summaries
+of primary sources, not benchmark reproductions. `last_verified` records the
+initial source inspection; a historical `status_as_of` is deliberately visible.
+Do not read this starting sample as a current inventory of every company's stack.
+No record was added to satisfy a numerical target.
+
+## Published leads
+
+| Lead | Record(s) | Important qualification |
+|---|---|---|
+| Shopify | YJIT; Storefront Renderer | Distinct projects. YJIT source is a 2022 porting account; storefront source explicitly describes agents. |
+| GitHub | Blackbird | Successor architecture, not a line translation. Source is a 2023 beta snapshot. Original languages left unknown. |
+| Microsoft | SymCrypt | Ongoing rewrite with formal verification; do not equate this with rewriting all Windows or with the FFI wrapper crate. |
+| Meta / WhatsApp | wamedia | One organization record, one bounded media-library replacement, not two company-wide migrations. |
+| Anthropic | C compiler experiment | Independent clean-room experiment, not adoption by GCC. C is input language; original implementation language is unknown. |
+| Bun | Rust port | July 2026 merged-port snapshot; JavaScriptCore is outside the stated rewrite scope. |
+| OpenAI | Codex native CLI | May 2025 announcement snapshot; coding-agent software is not automatically agent-built. |
+| Cloudflare | Pingora | NGINX successor for a particular service; architecture contributed to reported savings. |
+| Discord | Read States | Entire named service, not the Discord application. No AI inference from age. |
+| Vercel | Turborepo | Incremental port; announcement and completion retrospective are different dates. Exact completion day unknown. |
+| Confluent | First attempt; revised client | The first translation was discarded after a few weeks, not after the entire three-month feasibility study. Later Rust client reached GA. |
+| Ladybird | LibJS pipeline | Explicit human-directed agents; no claim that the full browser is Rust. |
+| pnpm | pnpm 12 | Stable release; distinguish default npm tag and compatibility exceptions. |
+| GitButler | Grit | Independent implementation. Body reports 99.3% tests, despite a broader headline. No legal conclusion about license compatibility. |
+| Vite | Rolldown integration | Component replacement, not a full Rust rewrite of Vite. |
+| Grab | Counter Service | Reported infrastructure cost reduction, not a universal Rust performance ratio. |
+| mold | Rust rewrite | Maintainer discussion establishes rationale and platform regressions. AI attribution remains unknown here. |
+| Statsig | Server Core | Shared multi-language SDK core; headline speedup remains a claim with limited benchmark context. |
+
+Each published TOML contains its primary URLs and evidence notes. Source availability
+was separately checked with `maintain links`; successful HTTP responses do not
+increase evidence confidence or reset verification dates.
+
+## Investigated but not yet published
+
+These are follow-up leads, not negative findings. They remain outside public counts.
+
+| Lead | Primary / discovery pointer | What still needs review |
+|---|---|---|
+| Google | https://blog.google/security/rust-in-android-move-fast-fix-things/ | Separate new Rust code from actual replacements; identify a bounded migration and source dates. General adoption statistics are insufficient. |
+| AWS | https://aws.amazon.com/blogs/aws/twenty-years-of-amazon-s3-and-building-whats-next/ | S3 retrospective located; map specific replacements, original stack and verification to first-class records. |
+| Yarn | https://v6.yarnpkg.com/blog/2026-01-28-yarn-6-preview.html | Preview lead located, but primary page could not be retrieved by research browser. Do not publish a mirror as primary evidence. |
+| Proton | https://proton.me/blog/next-generation-proton-mail-mobile-apps | Shared Rust core is documented; separate mobile application replacement from new UI/features and establish dates/scope. |
+| Agoda | https://medium.com/agoda-engineering/why-we-bet-on-rust-to-supercharge-feature-store-at-agoda-ed4a70d2efb7 | Official engineering publication located; full source/measurement review still needed. |
+
+## Follow-up priorities
+
+- Refresh older snapshot statuses using explicit later releases or maintainer reports.
+- Add further failed/reverted projects; the initial sample remains strongly biased
+  toward publicly reported successes. Do not manufacture failures to balance it.
+- Gather controlled, reproducible economic comparisons. Current counts and
+  publisher claims cannot establish that agents caused lower migration cost.
+- Record dated completion milestones only where source evidence supports exact days.
+- Review source updates without overwriting permanent record identity.
+
+An index used for discovery was https://halyph.github.io/blog/2026/2026-11-28-big-rust-rewrites/ .
+It is not a substitute for the primary evidence in the published files.

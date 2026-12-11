@@ -1,0 +1,6 @@
+<p class="eyebrow">THE PUBLIC INDEX</p><h1>Migration directory</h1><p class="lede">Engineering decisions, outcomes, and the evidence behind them.</p>
+<noscript><p>On static hosting, JavaScript enables filtering. All records remain readable below; organization and language links work without JavaScript.</p></noscript>
+<div class="directory"><aside><form action="/migrations" method="get" hx-get="/migrations" hx-target="#results" hx-swap="outerHTML" hx-push-url="true" hx-trigger="submit, change" hx-sync="this:replace">
+<label for="q">Search records</label><input id="q" type="search" name="q" value="{{ filters.q }}" placeholder="Project, organization, rationale…">
+{% for c in controls %}<label for="{{ c.name }}">{{ c.label }}</label><select id="{{ c.name }}" name="{{ c.name }}"><option value="">All</option>{% for (value,label) in c.options %}<option value="{{ value }}"{% if value == &c.value %} selected{% endif %}>{{ label }}</option>{% endfor %}</select>{% endfor %}
+<button type="submit" class="button">Apply filters</button><a class="reset" href="/migrations">Clear all</a></form></aside><div id="results" aria-live="polite">{{ results|safe }}</div></div>

@@ -1,0 +1,49 @@
+schema_version = 1
+id = "vercel-turborepo"
+slug = "vercel-turborepo"
+project = "Turborepo"
+organization = "Vercel"
+organization_slug = "vercel"
+industry = "Developer tools"
+description = "A staged Go-to-Rust port kept the build system shipping during the transition."
+original_languages = ["Go"]
+original_stack = "The Go implementation of the Turborepo build system."
+target_language = "Rust"
+scope = "Incremental migration"
+status = "Completed"
+status_as_of = "2024-02-12"
+rationale = "Improve the foundation for performance and cross-platform behavior."
+announced = "2023-03-07"
+started = "unknown"
+completed = "unknown"
+methodology = "Rust shim, mixed Go/Rust implementation, then a feature-gated all-Rust path."
+ai = "Unknown"
+ai_notes = "The cited source does not establish whether AI was used."
+ai_sources = []
+ai_models = []
+ai_tools = []
+compatibility = "Match command output, hashing and repository behavior."
+verification = ["Differential testing", "Integration tests", "Canary rollout"]
+verification_notes = "Compare old/new behavior, run integration tests and dogfood a canary before release."
+challenges = "Serialization changes and undocumented platform behavior complicated the port."
+lessons = "Specify behavior and ship minimal migration infrastructure early."
+remaining = "The port is complete in the cited retrospective; subsequent features are separate."
+repositories = ["https://github.com/vercel/turborepo"]
+last_verified = "2026-12-10"
+featured = true
+duration = "15 months (reported)"
+outcomes = []
+
+[[sources]]
+id = "primary"
+title = "Finishing Turborepo’s migration from Go to Rust"
+url = "https://vercel.com/blog/finishing-turborepos-migration-from-go-to-rust"
+kind = "Primary"
+note = "Primary account supporting the replacement relationship and the recorded scope/status."
+
+[[sources]]
+id = "announcement"
+title = "Why Turborepo is migrating from Go to Rust"
+url = "https://vercel.com/blog/turborepo-migration-go-rust"
+kind = "Primary"
+note = "Initial public migration rationale; announcement date."

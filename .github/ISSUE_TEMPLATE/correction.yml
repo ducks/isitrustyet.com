@@ -1,0 +1,16 @@
+name: Correct a record
+description: Report a factual error or missing qualification
+labels: [correction]
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Record ID or URL
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Disputed claim, proposed correction, and supporting source URLs
+    validations:
+      required: true

@@ -1,0 +1,11 @@
+bind = "127.0.0.1:3080"
+base_url = "https://isitrustyet.com"
+data_dir = "data/migrations"
+static_dir = "static"
+site_name = "Is It Rust Yet?"
+tagline = "Resistance is futile. Migration is incremental."
+# An empty value hides contribution links on private/local instances.
+repository_url = "https://github.com/ducks/isitrustyet.com"
+companion_url = "https://github.com/ducks/rewrite-in-rust"
+attribution_url = "https://getmoist.dev"
+stale_days = 180
