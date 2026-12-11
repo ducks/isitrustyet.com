@@ -1,0 +1,47 @@
+schema_version = 1
+id = "anthropic-messages-api"
+slug = "anthropic-messages-api"
+target_language = "Rust"
+started = "unknown"
+completed = "unknown"
+ai = "Confirmed agent-assisted"
+ai_notes = "Anthropic explicitly describes agent implementation and repair loops."
+ai_sources = ["primary"]
+ai_models = []
+ai_tools = ["Claude"]
+repositories = []
+last_verified = "2026-12-11"
+featured = false
+project = "Messages API request path"
+organization = "Anthropic"
+organization_slug = "anthropic"
+industry = "AI infrastructure"
+description = "Rust replaces the Python request-processing path around model inference."
+original_languages = ["Python"]
+original_stack = "Python Messages API; model inference is outside this migration."
+scope = "Component replacement"
+status = "Production"
+status_as_of = "2026-11-25"
+announced = "2026-11-25"
+rationale = "Reduce request-processing overhead as traffic grows."
+methodology = "Claude implemented the path; shadow comparisons dispatched agents to repair differences."
+compatibility = "Preserve request and response behavior without duplicate billing."
+verification = ["Differential testing", "Shadow traffic"]
+verification_notes = "Replay model output and compare privacy-preserving fingerprints at intermediate checkpoints."
+challenges = "Ported tests weakened assertions; high test pass rates concealed production mismatches."
+lessons = "Validate against behavior beyond the ported tests."
+remaining = "No independent reproduction; rollout dates within September are unspecified."
+
+[[sources]]
+id = "primary"
+title = "Migrating our Messages API to Rust"
+url = "https://www.anthropic.com/research/migrating-api-to-rust"
+kind = "Primary"
+note = "November 25 retrospective; production scope, agent workflow and measurements."
+
+[[outcomes]]
+category = "Performance"
+description = "About 70% lower CPU per request and 20% lower median time to first token."
+evidence = "Reported measurement"
+context = "Publisher-reported service results, not a controlled language comparison."
+sources = ["primary"]

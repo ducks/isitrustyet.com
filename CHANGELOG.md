@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+Expand the dataset from 20 to 28 sourced records, including six additional
+confirmed agent-assisted migrations and one confirmed AI-assisted experiment.
+Keep independent reimplementations and unproven production readiness explicit.
+
 ## 2026.12.10
 
 Initial observatory: sourced TOML migrations, validated evidence and unknowns,

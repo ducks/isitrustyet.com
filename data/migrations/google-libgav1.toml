@@ -1,0 +1,47 @@
+schema_version = 1
+id = "google-libgav1"
+slug = "google-libgav1"
+target_language = "Rust"
+started = "unknown"
+completed = "unknown"
+ai = "Confirmed agent-assisted"
+ai_notes = "Google attributes the rewrite to Antigravity /teamwork."
+ai_sources = ["primary"]
+ai_models = []
+ai_tools = ["Antigravity /teamwork"]
+repositories = []
+last_verified = "2026-12-11"
+featured = false
+project = "libgav1 Rust port"
+organization = "Google"
+organization_slug = "google"
+industry = "Media infrastructure"
+description = "Agents ported Google’s C++ AV1 decoder to Rust."
+original_languages = ["C++"]
+original_stack = "libgav1 C++ decoder and optimized assembly reference."
+scope = "Complete rewrite"
+status = "Experimental"
+status_as_of = "2026-11-13"
+announced = "2026-11-13"
+rationale = "Explore memory-safe systems migration and optimization."
+methodology = "Dependency-ordered module translation followed by profile-guided agent optimization."
+compatibility = "Bit-exact decoded output across the evaluated conformance suite."
+verification = ["Conformance tests", "Profiling"]
+verification_notes = "Google reports bit-exact parity; results have not been independently reproduced."
+challenges = "The initial Rust version was about four times slower."
+lessons = "A functioning port may require substantial optimization."
+remaining = "No production rollout or public Rust repository is established by this source. Announcement is the reviewed retrospective, not a claimed first disclosure."
+
+[[sources]]
+id = "primary"
+title = "Advancing science & engineering with Antigravity’s /teamwork"
+url = "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/"
+kind = "Primary"
+note = "November 13 report, memory-safe Rust rewrites section; no production deployment claim."
+
+[[outcomes]]
+category = "Performance"
+description = "Reported 20–30% faster decoding after optimization."
+evidence = "Reported measurement"
+context = "Compared with C++ and optimized assembly on x86_64 and ARM using sample clips."
+sources = ["primary"]

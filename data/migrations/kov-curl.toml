@@ -1,0 +1,48 @@
+schema_version = 1
+id = "kov-curl"
+slug = "kov-curl"
+target_language = "Rust"
+started = "2026-10-20"
+completed = "unknown"
+ai = "Confirmed agent-assisted"
+ai_notes = "The pinned README explicitly attributes implementation to Claude Code under human review."
+ai_sources = ["primary"]
+ai_models = []
+ai_tools = ["Claude Code"]
+repositories = ["https://github.com/kov/curl"]
+last_verified = "2026-12-11"
+featured = false
+project = "curl / libcurl Rust fork"
+organization = "kov"
+organization_slug = "kov"
+industry = "Networking"
+description = "An independent Rust fork targets curl’s command line and C ABI."
+original_languages = ["C"]
+original_stack = "curl and libcurl C reference tree; upstream curl has not adopted this fork."
+scope = "Independent reimplementation"
+status = "Experimental"
+status_as_of = "2026-12-11"
+announced = "unknown"
+rationale = "Explore stronger types and memory safety in a compatible implementation."
+methodology = "Maintainer-directed Claude Code implementation checked against the C tree."
+compatibility = "curl CLI and libcurl.so.4 ABI, with documented divergences."
+verification = ["Differential testing", "Compatibility tests", "Mutation testing"]
+verification_notes = "C-reference comparisons, ABI checks and mutation tests are reported. Some tests are substituted or excluded; the Windows Schannel table differs from the broad parity claim."
+challenges = "Keeping up with upstream changes remains a separate maintenance problem."
+lessons = "Compatibility claims need platform-specific results and exclusions."
+remaining = "Not an upstream replacement; production suitability and security are not independently established."
+outcomes = []
+
+[[sources]]
+id = "primary"
+title = "curl Rust fork README at reviewed revision"
+url = "https://github.com/kov/curl/blob/521286407b488599dab21ed8298b50b213ba150a/README.md"
+kind = "Primary"
+note = "Pinned implementation account and validation tables."
+
+[[sources]]
+id = "upstream"
+title = "Actual curl rewrites in rust"
+url = "https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/"
+kind = "Primary"
+note = "Upstream maintainer’s perspective on independence and ongoing maintenance."

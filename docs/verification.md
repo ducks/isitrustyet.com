@@ -38,3 +38,11 @@
 
 CI repeats the relevant checks before Pages publication. Live deployment evidence
 belongs in deployment.md once the workflow and custom-domain HTTPS checks complete.
+
+## Dataset expansion — December 11, 2026
+
+- `make check`: 25 Rust tests, two release guard tests, strict validation of 28 records.
+- `make browser`: all 28 profiles, HTMX/history, no-JS forms, themes and mobile checks passed.
+- `make static-browser`: Pages export, filters, history, internal links and downloads passed.
+- `maintain links`: all 39 distinct source URLs returned success. This verifies reachability, not claims.
+- Primary-source review details and exclusions are recorded in `docs/research.md`.

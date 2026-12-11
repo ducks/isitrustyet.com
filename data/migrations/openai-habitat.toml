@@ -1,0 +1,55 @@
+schema_version = 1
+id = "openai-habitat"
+slug = "openai-habitat"
+target_language = "Rust"
+started = "unknown"
+completed = "unknown"
+ai = "Confirmed agent-assisted"
+ai_notes = "The engineering account explicitly names Codex and GPT-5.5."
+ai_sources = ["primary"]
+ai_models = ["GPT-5.5"]
+ai_tools = ["Codex"]
+repositories = []
+last_verified = "2026-12-11"
+featured = false
+project = "Habitat storage service"
+organization = "OpenAI"
+organization_slug = "openai"
+industry = "AI infrastructure"
+description = "A Rust service replaces Habitat’s Python serving layer."
+original_languages = ["Python"]
+original_stack = "Python online-storage service, not the underlying Cosmos DB implementation."
+scope = "Complete rewrite"
+status = "Production"
+status_as_of = "2026-09-11"
+announced = "2026-09-11"
+rationale = "Reduce resources consumed by a large production service."
+methodology = "Two engineers rewrote the service with Codex and GPT-5.5 in Q2 2026."
+team_size = 2
+compatibility = "Continue serving Habitat’s storage clients."
+verification = ["Unknown"]
+verification_notes = "The article does not describe rewrite-specific correctness checks."
+challenges = "Unknown for the Rust port; earlier Python scaling issues are described separately."
+lessons = "The team deferred rewriting while addressing higher-priority scaling problems."
+remaining = "95% of production requests used Rust at the source date; Python retirement was still planned."
+
+[[sources]]
+id = "primary"
+title = "Rapidly scaling online storage to serve over 1 billion ChatGPT users"
+url = "https://openai.com/index/scaling-storage-one-billion-users-part-one/"
+kind = "Primary"
+note = "September 11 account; Rust section establishes scope, attribution and partial rollout."
+
+[[outcomes]]
+category = "Performance"
+description = "Reported 6x CPU efficiency."
+evidence = "Reported measurement"
+context = "Compared with the Python service; benchmark details are not supplied."
+sources = ["primary"]
+
+[[outcomes]]
+category = "Memory"
+description = "Reported 15x memory efficiency."
+evidence = "Reported measurement"
+context = "Publisher comparison, not independently reproduced."
+sources = ["primary"]

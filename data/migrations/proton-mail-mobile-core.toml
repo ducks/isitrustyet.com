@@ -1,0 +1,47 @@
+schema_version = 1
+id = "proton-mail-mobile-core"
+slug = "proton-mail-mobile-core"
+target_language = "Rust"
+started = "unknown"
+completed = "unknown"
+ai = "Unknown"
+ai_notes = "AI involvement is not established by the reviewed evidence."
+ai_sources = []
+ai_models = []
+ai_tools = []
+repositories = []
+last_verified = "2026-12-11"
+featured = false
+project = "Mail mobile shared core"
+organization = "Proton"
+organization_slug = "proton"
+industry = "Email"
+description = "A shared Rust business-logic layer replaces separate mobile implementations."
+original_languages = ["Unknown"]
+original_stack = "Separate iOS and Android Mail implementations; reviewed source does not enumerate their old languages."
+scope = "Component replacement"
+status = "Production"
+status_as_of = "2026-02-02"
+announced = "2026-02-02"
+rationale = "Reduce duplicated implementation and platform feature gaps."
+methodology = "Rebuild shared business and navigation logic in Rust, retaining native platform interfaces."
+compatibility = "Native iOS and Android experience, encryption and offline capabilities."
+verification = ["End-to-end tests"]
+verification_notes = "The retrospective emphasizes E2E testing; detailed coverage is not disclosed."
+challenges = "Shared defects can affect both platforms; engineers must work across language boundaries."
+lessons = "Code sharing requires organizational changes as well as a new language."
+remaining = "Native UI remains; this is not an all-Rust application. Launch reported as September 2025 without an exact day."
+
+[[sources]]
+id = "primary"
+title = "Proton’s new Mail mobile apps: there’s more than meets the eye"
+url = "https://proton.me/blog/next-generation-proton-mail-mobile-apps"
+kind = "Primary"
+note = "February 2 retrospective distinguishes the shared core from native UI."
+
+[[outcomes]]
+category = "Other"
+description = "Almost 80% shared code across mobile platforms."
+evidence = "Reported claim"
+context = "Publisher architectural estimate, not an independent measurement."
+sources = ["primary"]

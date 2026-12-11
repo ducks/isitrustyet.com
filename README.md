@@ -4,7 +4,7 @@
 
 An open-source observatory of significant Rust migrations and reimplementations.
 Engineering outcomes, primary sources, and explicit unknowns — including abandoned
-attempts and independent experiments. The initial curated dataset contains 20
+attempts and independent experiments. The curated dataset contains 28
 records; it is not a census and does not establish causal effects of AI tooling.
 
 ## Run locally

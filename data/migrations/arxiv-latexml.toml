@@ -1,0 +1,48 @@
+schema_version = 1
+id = "arxiv-latexml"
+slug = "arxiv-latexml"
+target_language = "Rust"
+started = "unknown"
+completed = "unknown"
+ai = "Confirmed agent-assisted"
+ai_notes = "Section 6 explicitly describes agentic coding after years of handwritten work."
+ai_sources = ["primary"]
+ai_models = ["Claude Opus 4.6", "Claude Opus 4.7"]
+ai_tools = []
+repositories = []
+last_verified = "2026-12-11"
+featured = false
+project = "LaTeXML Rust port"
+organization = "arXiv / NIST"
+organization_slug = "arxiv-nist"
+industry = "Scientific publishing"
+description = "An existing Rust port of Perl LaTeXML advances with coding agents."
+original_languages = ["Perl"]
+original_stack = "NIST’s Perl TeX-to-XML/HTML conversion pipeline."
+scope = "Complete rewrite"
+status = "In progress"
+status_as_of = "2026-05-15"
+announced = "2026-05-15"
+rationale = "Lower conversion costs and accelerate submission previews."
+methodology = "Build on a handwritten Rust foundation with agent iterations and senior-maintainer review."
+team_size = 1
+compatibility = "Engineering parity for document structure and HTML/MathML output, not byte identity."
+verification = ["Compatibility tests", "Schema validation"]
+verification_notes = "Core tests and several hundred articles; compiler, clippy and RelaxNG feedback."
+challenges = "Broad corpus parity remained unestablished."
+lessons = "A bounded task and executable reference support supervised translation."
+remaining = "Private code at publication; Perl remains the production recommendation. Work began in 2016, exact day unknown."
+
+[[sources]]
+id = "primary"
+title = "Scaling Accessible Mathematics on arXiv: HTML Conversion and MathML 4"
+url = "https://arxiv.org/html/2605.16562v1"
+kind = "Primary"
+note = "Dated first version; sections 6 and author contributions establish implementation and limits."
+
+[[outcomes]]
+category = "Performance"
+description = "Early matched-input tests reportedly ran 10–30x faster."
+evidence = "Reported measurement"
+context = "Limited evaluation slice, not corpus-wide production results."
+sources = ["primary"]

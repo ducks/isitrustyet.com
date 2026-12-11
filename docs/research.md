@@ -1,4 +1,4 @@
-# Initial research ledger
+# Research ledger
 
 Reviewed December 10–11, 2026. Published entries are concise original summaries
 of primary sources, not benchmark reproductions. `last_verified` records the
@@ -39,10 +39,9 @@ These are follow-up leads, not negative findings. They remain outside public cou
 
 | Lead | Primary / discovery pointer | What still needs review |
 |---|---|---|
-| Google | https://blog.google/security/rust-in-android-move-fast-fix-things/ | Separate new Rust code from actual replacements; identify a bounded migration and source dates. General adoption statistics are insufficient. |
+| Google (further projects) | https://bughunters.google.com/blog/scaling-memory-safety | libgav1 is now included. giflib primary article could not be read; Zircon remains a follow-up requiring a separate scope/status review. General adoption statistics are insufficient. |
 | AWS | https://aws.amazon.com/blogs/aws/twenty-years-of-amazon-s3-and-building-whats-next/ | S3 retrospective located; map specific replacements, original stack and verification to first-class records. |
 | Yarn | https://v6.yarnpkg.com/blog/2026-01-28-yarn-6-preview.html | Preview lead located, but primary page could not be retrieved by research browser. Do not publish a mirror as primary evidence. |
-| Proton | https://proton.me/blog/next-generation-proton-mail-mobile-apps | Shared Rust core is documented; separate mobile application replacement from new UI/features and establish dates/scope. |
 | Agoda | https://medium.com/agoda-engineering/why-we-bet-on-rust-to-supercharge-feature-store-at-agoda-ed4a70d2efb7 | Official engineering publication located; full source/measurement review still needed. |
 
 ## Follow-up priorities
@@ -57,3 +56,34 @@ These are follow-up leads, not negative findings. They remain outside public cou
 
 An index used for discovery was https://halyph.github.io/blog/2026/2026-11-28-big-rust-rewrites/ .
 It is not a substitute for the primary evidence in the published files.
+
+## Expansion review — December 11, 2026
+
+Added eight records. The catalog now contains 28 migrations: 13 confirmed
+agent-assisted, one confirmed AI-assisted, and 14 with unknown AI involvement.
+Nine have production evidence as of their individual source dates. These are
+coverage counts, not estimates of worldwide adoption or present deployment share.
+
+| Record | Review decision |
+|---|---|
+| `anthropic-messages-api` | Production request path, not model inference; metrics remain publisher reports. |
+| `github-copilot-runtime` | Incremental runtime port; exact completion milestone supported, UI excluded. |
+| `openai-habitat` | Production but partial traffic cutover; correctness methodology undisclosed. |
+| `arxiv-latexml` | Ongoing port with a substantial handwritten foundation; Perl still recommended at source date. |
+| `tsz-typescript` | Independent experiment; AI assistance confirmed, stronger agent attribution withheld. |
+| `proton-mail-mobile-core` | Shared business logic, native UI retained; old implementation languages left unknown. |
+| `kov-curl` | Independent experiment; compatibility exceptions and upstream maintenance concerns retained. |
+| `google-libgav1` | Experimental classification because the source does not establish a production rollout. |
+
+Every new record cites inspected primary evidence. Mutable README sources for
+tsz and kov/curl are pinned to exact Git revisions and were read through GitHub's
+contents API. No third-party project code was run, and benchmark/test claims were
+not reproduced. Unknown announcement dates were not replaced with repository
+creation dates; retrospective publication dates do not claim first disclosure.
+
+Additional discovery index: https://github.com/kevincouton/awesome-rust-migrations .
+Its summaries were treated only as leads and not copied into records. Further
+leads include pgrust, independent formatter ports, and additional Google work;
+these remain outside the counts pending primary-source review. Existing AWS,
+Yarn and Agoda leads remain unresolved. This pass expands coverage rather than
+refreshing the status of every historical record.
