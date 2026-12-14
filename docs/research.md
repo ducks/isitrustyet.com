@@ -87,3 +87,36 @@ leads include pgrust, independent formatter ports, and additional Google work;
 these remain outside the counts pending primary-source review. Existing AWS,
 Yarn and Agoda leads remain unresolved. This pass expands coverage rather than
 refreshing the status of every historical record.
+
+## Community rewrites — December 14, 2026
+
+Added RSCode and discourse-rs after reviewing their public READMEs and the
+Discourse port's roadmap. Both are independent reimplementations, attributed to
+their own maintainers. RSCode explicitly documents agent development; discourse-rs
+remains AI Unknown. Both use In progress to preserve documented remaining work.
+Source links track main; exact announcement/completion dates remain unknown.
+No benchmarks were reproduced or adopted. The Community rewrites section includes
+all records with Independent reimplementation scope; it is not an endorsement.
+
+## Popular rewrite discovery — December 14, 2026
+
+A targeted web scan checked eight public GitHub repositories against the local
+catalog; none was already listed. Rounded stars below are a discovery snapshot,
+not quality scores or a comprehensive ranking. Leads are saved in data/candidates
+and excluded from the public loader pending full source review.
+
+| Project | Approx. stars | Proposed scope | Primary source |
+|---|---:|---|---|
+| uutils/coreutils | 24.5k | Independent reimplementation | https://github.com/uutils/coreutils |
+| sudo-rs | 4.5k | Independent reimplementation | https://github.com/trifectatechfoundation/sudo-rs |
+| RustPython | 22.5k | Independent reimplementation | https://github.com/RustPython/RustPython |
+| gitoxide | 12.2k | Independent reimplementation | https://github.com/GitoxideLabs/gitoxide |
+| uv | 93.3k | Successor implementation | https://github.com/astral-sh/uv |
+| Ruff | 52.0k | Successor implementation | https://github.com/astral-sh/ruff |
+| fish shell | 34.7k | Incremental migration | https://github.com/fish-shell/fish-shell |
+| SWC | 34.2k | Needs scope review | https://github.com/swc-project/swc |
+
+Prioritize coreutils, sudo-rs, RustPython and gitoxide for Community rewrites.
+Fish belongs in the upstream migration catalog (https://fishshell.com/blog/rustport/).
+uv and Ruff need successor-implementation treatment; SWC needs a more specific
+replacement case. Leave AI involvement unknown until explicitly documented.

@@ -26,7 +26,7 @@ try{
   await page.waitForFunction(()=>document.querySelector('.record[hidden]'));
   const data=await(await fetch(base+'/api/v1/migrations.json')).json();
   assert.equal(await page.locator('.record:not([hidden])').count(),data.migrations.filter(r=>r.ai==='Confirmed agent-assisted').length);
-  for(const path of ['/','/migrations/','/analytics/','/timeline/','/data/','/methodology/','/languages/cpp/','/organizations/shopify/']){
+  for(const path of ['/','/community/','/migrations/','/analytics/','/timeline/','/data/','/methodology/','/languages/cpp/','/organizations/shopify/']){
     const response=await page.goto(base+path);assert.equal(response.status(),200,path);
     for(const link of await page.locator('a[href]').evaluateAll(els=>els.map(e=>e.href))){
       const u=new URL(link);if(u.origin!==new URL(base).origin || u.hash)continue;

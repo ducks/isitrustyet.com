@@ -43,6 +43,7 @@ pub async fn build(c: Catalog, mut config: Config, out: &Path) -> Result<()> {
     let mut paths: BTreeSet<String> = [
         "/",
         "/migrations",
+        "/community",
         "/timeline",
         "/analytics",
         "/methodology",

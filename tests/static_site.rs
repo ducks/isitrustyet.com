@@ -14,6 +14,7 @@ async fn builds_only_verified_records_and_supports_project_paths() {
     assert!(home.contains("static-filter.js"));
     assert!(!home.contains("src=\"/static/"));
     assert!(out.join("404.html").is_file());
+    assert!(out.join("community/index.html").is_file());
     assert!(out.join("api/v1/migrations.json").is_file());
     assert!(!out.join("data/candidates").exists());
     for r in &c.records {

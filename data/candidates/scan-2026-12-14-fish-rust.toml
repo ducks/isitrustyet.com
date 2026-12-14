@@ -1,0 +1,5 @@
+schema_version = 1
+title = "fish shell"
+url = "https://github.com/fish-shell/fish-shell"
+note = "Online scan December 14, 2026: GitHub displays approximately 34.7k stars, a popularity signal only. Proposed scope: Incremental migration. Upstream C++ to Rust port, not an independent reimplementation. Primary retrospective: https://fishshell.com/blog/rustport/ Not publication-reviewed; no AI classification inferred."
+state = "Needs review"

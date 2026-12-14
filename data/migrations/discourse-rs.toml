@@ -1,0 +1,48 @@
+schema_version = 1
+target_language = "Rust"
+scope = "Independent reimplementation"
+started = "unknown"
+completed = "unknown"
+announced = "unknown"
+status = "In progress"
+status_as_of = "2026-12-14"
+last_verified = "2026-12-14"
+featured = false
+ai = "Unknown"
+ai_notes = "Reviewed sources do not establish AI involvement."
+ai_sources = []
+ai_models = []
+ai_tools = []
+outcomes = []
+id = "discourse-rs"
+slug = "discourse-rs"
+project = "discourse-rs"
+organization = "ducks and contributors"
+organization_slug = "ducks"
+industry = "Community platforms"
+description = "A community Rust port of Discourse targeting database and JSON API compatibility."
+original_languages = ["Ruby"]
+original_stack = "Discourse Rails backend; replacing the Ember browser client is also planned."
+rationale = "Preserve Discourse compatibility in a Rust implementation."
+methodology = "Port Rails behavior and request specs; compare against recorded Discourse responses."
+compatibility = "Targets the existing database schema and JSON API."
+verification = ["Differential testing", "Request-spec tests"]
+verification_notes = "Parity fixtures compare responses, writes and jobs. Known gaps have explicit markers; tests were not independently run for this review."
+challenges = "Incomplete endpoint, authentication and plugin parity."
+lessons = "Compatibility needs behavioral comparisons as well as matching schemas."
+remaining = "Roadmap includes unfinished parity work and a planned Rust browser client."
+repositories = ["https://github.com/ducks/discourse-rs"]
+
+[[sources]]
+id = "readme"
+title = "discourse-rs README"
+url = "https://github.com/ducks/discourse-rs/blob/main/README.md"
+kind = "Primary"
+note = "Reviewed December 14, 2026; maintainer documentation, not independent verification."
+
+[[sources]]
+id = "roadmap"
+title = "discourse-rs roadmap"
+url = "https://github.com/ducks/discourse-rs/blob/main/ROADMAP.md"
+kind = "Primary"
+note = "Supports unfinished compatibility scope and In progress status."

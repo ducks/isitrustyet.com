@@ -1,0 +1,5 @@
+schema_version = 1
+title = "sudo-rs"
+url = "https://github.com/trifectatechfoundation/sudo-rs"
+note = "Online scan December 14, 2026: GitHub displays approximately 4.5k stars, a popularity signal only. Proposed scope: Independent reimplementation. sudo/su replacement; review supported policy features, audits and deployment evidence. Not publication-reviewed; no AI classification inferred."
+state = "Needs review"

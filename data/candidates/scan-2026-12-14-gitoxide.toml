@@ -1,0 +1,5 @@
+schema_version = 1
+title = "gitoxide"
+url = "https://github.com/GitoxideLabs/gitoxide"
+note = "Online scan December 14, 2026: GitHub displays approximately 12.2k stars, a popularity signal only. Proposed scope: Independent reimplementation. Git implementation and libraries; review supported operations and distinguish library adoption from full CLI compatibility. Not publication-reviewed; no AI classification inferred."
+state = "Needs review"

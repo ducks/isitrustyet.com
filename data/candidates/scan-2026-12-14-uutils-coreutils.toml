@@ -1,0 +1,5 @@
+schema_version = 1
+title = "uutils/coreutils"
+url = "https://github.com/uutils/coreutils"
+note = "Online scan December 14, 2026: GitHub displays approximately 24.5k stars, a popularity signal only. Proposed scope: Independent reimplementation. GNU coreutils replacement; review utility-specific conformance and deployment evidence. Not publication-reviewed; no AI classification inferred."
+state = "Needs review"
