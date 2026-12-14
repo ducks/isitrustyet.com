@@ -34,6 +34,7 @@ async fn all_routes_and_seo() {
     for p in [
         "/",
         "/migrations",
+        "/community",
         "/timeline",
         "/analytics",
         "/methodology",
@@ -110,4 +111,43 @@ async fn filtered_empty_state() {
     let (_, _, b) = request("/migrations?q=does-not-exist-9876", false).await;
     assert!(b.contains("No matching records"));
     assert!(b.contains("0 matching migrations"));
+}
+
+#[tokio::test]
+async fn community_selects_independent_reimplementations() {
+    let mut records = Catalog::load(std::path::Path::new("data/migrations"))
+        .unwrap()
+        .records;
+    records.truncate(2);
+    records[0].scope = serde_json::from_str("\"Independent reimplementation\"").unwrap();
+    records[1].scope = serde_json::from_str("\"Component replacement\"").unwrap();
+    let included = records[0].slug.clone();
+    let excluded = records[1].slug.clone();
+    let router = router(App {
+        catalog: std::sync::Arc::new(Catalog::new(records).unwrap()),
+        config: Config::load().unwrap(),
+    });
+    let response = router
+        .oneshot(
+            Request::builder()
+                .uri("/community")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(response.status(), StatusCode::OK);
+    let body = String::from_utf8(
+        response
+            .into_body()
+            .collect()
+            .await
+            .unwrap()
+            .to_bytes()
+            .to_vec(),
+    )
+    .unwrap();
+    assert!(body.contains(&format!("data-slug=\"{included}\"")));
+    assert!(!body.contains(&format!("data-slug=\"{excluded}\"")));
+    assert!(body.contains("does not imply upstream endorsement or production readiness"));
 }

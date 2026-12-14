@@ -1,0 +1,5 @@
+schema_version = 1
+title = "Ruff"
+url = "https://github.com/astral-sh/ruff"
+note = "Online scan December 14, 2026: GitHub displays approximately 52.0k stars, a popularity signal only. Proposed scope: Successor implementation. Rust Python linting/formatting tool; review replacement relationship and compatibility with established tools. Not publication-reviewed; no AI classification inferred."
+state = "Needs review"

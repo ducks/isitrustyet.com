@@ -4,7 +4,7 @@
 
 An open-source observatory of significant Rust migrations and reimplementations.
 Engineering outcomes, primary sources, and explicit unknowns — including abandoned
-attempts and independent experiments. The curated dataset contains 28
+attempts and independent experiments. The curated dataset contains 30
 records; it is not a census and does not establish causal effects of AI tooling.
 
 ## Run locally
@@ -108,3 +108,6 @@ Is It Rust Yet? documents migrations. The companion toolkit
 https://github.com/ducks/rewrite-in-rust helps engineers carry them out.
 
 A Moist project: https://getmoist.dev
+
+Community rewrites are collected at `/community` using the existing Independent
+reimplementation scope, and remain searchable in the complete directory.

@@ -1,0 +1,5 @@
+schema_version = 1
+title = "uv"
+url = "https://github.com/astral-sh/uv"
+note = "Online scan December 14, 2026: GitHub displays approximately 93.3k stars, a popularity signal only. Proposed scope: Successor implementation. Replaces Python packaging workflows including pip; not an upstream pip port. Review compatibility boundaries. Not publication-reviewed; no AI classification inferred."
+state = "Needs review"

@@ -85,6 +85,7 @@ pub fn sitemap(c: &Catalog, config: &Config) -> String {
     let mut paths = vec![
         "/".to_owned(),
         "/migrations".into(),
+        "/community".into(),
         "/timeline".into(),
         "/analytics".into(),
         "/methodology".into(),

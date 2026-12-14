@@ -110,6 +110,7 @@ async fn home(State(a): State<App>) -> Response {
         "<section class=\"hero\"><p class=\"eyebrow\">THE RUST MIGRATION OBSERVATORY</p><h1>Rust migrations.<br><em>An engineering record.</em></h1><p class=\"lede\">An open record of what moves to Rust, how it gets there, and what happens next. From incremental ports to agent-assisted rewrites.</p><p class=\"tagline\">{}</p><a class=\"button\" href=\"/migrations\">Explore the directory <span aria-hidden=\"true\">↗</span></a> <a class=\"text-link\" href=\"/methodology\">How we track migrations</a></section>",
         html(&a.config.tagline)
     );
+    s.push_str("<section><h2>Community rewrites</h2><p>Independent projects rebuilding familiar software in Rust, with compatibility goals and evidence of their progress.</p><a href=\"/community\">Explore community rewrites →</a></section>");
     s.push_str(&stats(&a.catalog));
     s.push_str("<p class=\"muted\">Observations from tracked records, not a census of Rust adoption. Production reflects the cited evidence date.</p><div class=\"section-heading\"><h2>Recent announcements</h2><a href=\"/timeline\">View timeline →</a></div>");
     s.push_str(&cards(
@@ -212,6 +213,24 @@ fn controls(a: &App, f: &Filters) -> Vec<Control> {
         },
     ]
 }
+async fn community(State(a): State<App>) -> Response {
+    let records = a.catalog.filter(&Filters {
+        scope: "Independent reimplementation".into(),
+        ..Default::default()
+    });
+    let mut content = String::from(
+        "<p class=\"eyebrow\">INDEPENDENT REIMPLEMENTATIONS</p><h1>Community rewrites</h1><p class=\"lede\">Community projects rebuilding existing software in Rust.</p><p>Explore their compatibility goals, current status, testing and reported outcomes. Inclusion does not imply upstream endorsement or production readiness.</p><p><a href=\"/migrations?scope=Independent%20reimplementation\">Search and filter community rewrites →</a></p>",
+    );
+    content.push_str(&cards(&records));
+    render(
+        &a,
+        "/community",
+        "Community rewrites",
+        "Independent Rust reimplementations, their compatibility goals and evidence.",
+        content,
+    )
+}
+
 async fn directory(
     State(a): State<App>,
     Query(f): Query<Filters>,
@@ -531,7 +550,7 @@ async fn robots(State(a): State<App>) -> String {
     )
 }
 pub fn router(app: App) -> Router {
-    Router::new().route("/",get(home)).route("/migrations",get(directory)).route("/migrations/{slug}",get(profile))
+    Router::new().route("/",get(home)).route("/migrations",get(directory)).route("/community",get(community)).route("/migrations/{slug}",get(profile))
         .route("/organizations/{slug}",get(organization)).route("/languages/{slug}",get(language))
         .route("/timeline",get(timeline)).route("/analytics",get(analytics)).route("/methodology",get(methodology)).route("/data",get(data))
         .route("/api/v1/migrations",get(dataset)).route("/api/v1/migrations.json",get(dataset)).route("/data/migrations.json",get(download)).route("/data/migrations.csv",get(csv))

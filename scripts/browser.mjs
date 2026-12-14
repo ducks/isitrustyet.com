@@ -46,7 +46,7 @@ try {
   }
   for(const viewport of [{width:390,height:844},{width:1440,height:1050}]){
     await page.setViewportSize(viewport);
-    for(const path of ['/','/migrations','/analytics','/timeline','/migrations/shopify-storefront']){
+    for(const path of ['/','/community','/migrations','/analytics','/timeline','/migrations/shopify-storefront']){
       await page.goto(base+path);
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`overflow ${path} at ${viewport.width}`);
       assert.equal(await page.locator('h1').count(),1);

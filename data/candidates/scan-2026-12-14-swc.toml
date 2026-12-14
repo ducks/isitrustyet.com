@@ -1,0 +1,5 @@
+schema_version = 1
+title = "SWC"
+url = "https://github.com/swc-project/swc"
+note = "Online scan December 14, 2026: GitHub displays approximately 34.2k stars, a popularity signal only. Proposed scope: Needs scope review. Rust web tooling; verify the specific replaced implementation and adoption before treating this as a migration. Not publication-reviewed; no AI classification inferred."
+state = "Needs review"

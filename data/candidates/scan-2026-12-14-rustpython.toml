@@ -1,0 +1,5 @@
+schema_version = 1
+title = "RustPython"
+url = "https://github.com/RustPython/RustPython"
+note = "Online scan December 14, 2026: GitHub displays approximately 22.5k stars, a popularity signal only. Proposed scope: Independent reimplementation. Python interpreter; distinguish the implementation language from Python as the input language. Review CPython compatibility and extension limitations. Not publication-reviewed; no AI classification inferred."
+state = "Needs review"
