@@ -1,0 +1,5 @@
+schema_version = 1
+title = "Yarn 6"
+url = "https://yarnpkg.com/concepts/yarn-6"
+note = "Yarn documents a JavaScript to Rust rewrite in release candidate / preview. Review production preview usage separately from general availability. Earlier announcement at https://v6.yarnpkg.com/blog/2026-01-28-yarn-6-preview.html"
+state = "Needs review"

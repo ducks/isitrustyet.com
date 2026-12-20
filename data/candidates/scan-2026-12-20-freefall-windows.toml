@@ -1,0 +1,5 @@
+schema_version = 1
+title = "Freefall for Windows"
+url = "https://github.com/FelixJiashengFu/freefall-windows"
+note = "The README credits walidboulanouar/freefall and describes a native Rust client for Windows 10/11 alongside Python components. Review client scope and upstream lineage before classifying this independent adaptation."
+state = "Needs review"

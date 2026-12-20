@@ -120,3 +120,29 @@ Prioritize coreutils, sudo-rs, RustPython and gitoxide for Community rewrites.
 Fish belongs in the upstream migration catalog (https://fishshell.com/blog/rustport/).
 uv and Ruff need successor-implementation treatment; SWC needs a more specific
 replacement case. Leave AI involvement unknown until explicitly documented.
+
+## Source check — December 20, 2026
+
+The configured GitButler feed matched only the existing Grit source. A separate
+search yielded five unpublished candidates in data/candidates/scan-2026-12-20-*.toml.
+Wasmer and Jason McAffee describe backend rewrites. The GPS ingestion team kept
+Node.js after testing Rust. Yarn's January preview article was accessible this
+time, and https://yarnpkg.com/concepts/yarn-6 describes release candidate status.
+
+### Freefall and related desktop agents
+
+https://github.com/FelixJiashengFu/freefall-windows explicitly credits the macOS
+agent at https://github.com/walidboulanouar/freefall. The candidate covers the
+native Rust Windows client. Python components remain. Check shared history with
+https://github.com/BenjaminHornung/freefall-windows before counting another port.
+
+These Rust projects describe themselves as Skydive alternatives. Keep them as
+discovery pointers pending evidence of a specific reimplementation.
+
+- DeskDive for Linux, Windows and macOS — https://github.com/lymvista/DeskDive
+- OpenDive for Windows and macOS — https://github.com/sourabhsinha396/opendive
+- open-skydive for macOS with experimental Linux support — https://github.com/Rikinshah787/open-skydive
+
+The similarly named https://github.com/colonelpanic8/freefall describes an
+unofficial Skydive client using Rust and Kotlin. Confirm lineage separately.
+Platform coverage comes from project documentation. No apps were run.

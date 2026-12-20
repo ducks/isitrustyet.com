@@ -1,0 +1,5 @@
+schema_version = 1
+title = "Jason McAffee service rewrites"
+url = "https://www.jasonmcaffee.com/articles/rust-rewrite"
+note = "August 2026 account of eight service rewrites. Check the original stack per service and separate reported measurements from the unrelated comparison workloads."
+state = "Needs review"

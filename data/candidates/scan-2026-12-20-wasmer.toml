@@ -1,0 +1,5 @@
+schema_version = 1
+title = "Wasmer backend"
+url = "https://wasmer.io/posts/ported-wasmer-backend-django-to-rust"
+note = "June 3, 2026 engineering retrospective on porting the Django backend to Rust. Review architecture changes alongside reported infrastructure savings."
+state = "Needs review"
