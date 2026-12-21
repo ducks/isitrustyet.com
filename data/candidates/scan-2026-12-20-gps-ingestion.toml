@@ -1,0 +1,5 @@
+schema_version = 1
+title = "GPS ingestion prototype"
+url = "https://guillermolg.com/blog/rust-vs-node-vs-bun"
+note = "February 27, 2026 account of testing a Rust implementation of an MQTT to ClickHouse pipeline. The team kept Node.js. Review as a research experiment, with no production Rust rollout established."
+state = "Needs review"
