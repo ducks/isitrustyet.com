@@ -1,0 +1,68 @@
+schema_version = 1
+id = "ducks-hedgehog"
+slug = "ducks-hedgehog"
+project = "hedgehog edge proxy"
+organization = "ducks and contributors"
+organization_slug = "ducks"
+industry = "Community platforms"
+description = "A Rust proxy that reimplements the response contract of Discourse's nginx.sample.conf, verified by differential replay against real nginx."
+original_languages = ["C"]
+original_stack = "nginx serving Discourse through config/nginx.sample.conf (static file rules, proxy_cache keys, X-Accel-Redirect, gzip policy)."
+target_language = "Rust"
+scope = "Component replacement"
+status = "Experimental"
+status_as_of = "2026-12-21"
+announced = "2026-12-17"
+started = "unknown"
+completed = "unknown"
+rationale = "The sample conf is an untested edge contract whose behavior depends on nginx parts with live advisories; documenting it line by line also exposed seven cached-response bugs."
+methodology = "Reimplement each conf location's observable behavior on pingora rather than translating nginx; judge with a parameterized contract spec and a differential replay of production-derived paths against nginx on the same backend."
+ai = "Confirmed agent-assisted"
+ai_notes = "The project's maintainer confirmed in review (December 21, 2026) that the spike was built heavily with AI agents. Specific model and tool identities are not documented in public sources."
+ai_sources = ["maintainer"]
+ai_models = []
+ai_tools = []
+compatibility = "Matched to the sample conf's observable semantics; seven documented deviations where the nginx behavior is treated as a bug rather than intent. TLS stays upstream; brotli unsupported on both sides."
+verification = ["Differential testing", "Production-traffic replay"]
+verification_notes = "440 deduplicated GET paths from real forum traffic replayed through nginx 1.26.3 and a CI-built hedgehog binary against the same Rails backend; status plus nine cache/routing response headers compared. The harness and conf are committed in the repository. Not independently reproduced for this review."
+challenges = "Reproducing cache-key, header-normalization and gzip interaction semantics closely enough that a byte-level diff stays at zero on mixed real traffic."
+lessons = "Writing the config contract down surfaced seven places where the reference behavior was itself a bug; diff harnesses need a negative control before a zero is believable."
+remaining = "Has never served production traffic; latency comparison pending; deployment story unrecorded."
+repositories = ["https://github.com/ducks/hedgehog"]
+last_verified = "2026-12-21"
+featured = false
+
+[[sources]]
+id = "readme"
+title = "hedgehog README"
+url = "https://github.com/ducks/hedgehog"
+kind = "Primary"
+note = "Reviewed December 21, 2026; establishes contract scope, pingora basis, and the working-spike-not-production status."
+
+[[sources]]
+id = "contract"
+title = "hedgehog contract doc"
+url = "https://github.com/ducks/hedgehog/blob/main/docs/contract.md"
+kind = "Primary"
+note = "Line-by-line mapping of the nginx sample conf and its advisories to the Rust implementation, including the seven deliberate deviations."
+
+[[sources]]
+id = "parity"
+title = "hedgehog nginx parity results"
+url = "https://github.com/ducks/hedgehog/blob/main/tools/parity-results-20261221.md"
+kind = "Primary"
+note = "Supports the 440-path differential replay result and the recorded header comparison set."
+
+[[sources]]
+id = "maintainer"
+title = "hedgehog maintainer statement on development method"
+url = "https://github.com/ducks/hedgehog"
+kind = "Primary"
+note = "Direct statement by the project's maintainer (owner of this site's data), December 21, 2026: the project was built heavily with AI agents."
+
+[[outcomes]]
+category = "Other"
+description = "Zero mismatches on the compared response contract across 440 production-derived paths (440 of 440 identical), versus nginx on the same application backend."
+evidence = "Reported measurement"
+context = "Maintainer-run differential replay of real forum traffic through nginx 1.26.3 and the CI-built hedgehog binary; body bytes excluded where the backend embeds nonces. Not independently reproduced."
+sources = ["parity"]
