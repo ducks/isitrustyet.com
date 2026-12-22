@@ -1,0 +1,54 @@
+schema_version = 1
+id = "ducks-squeal"
+slug = "ducks-squeal"
+project = "Squeal"
+organization = "ducks and contributors"
+organization_slug = "ducks"
+industry = "Databases"
+description = "An experimental Rust database that implements the PostgreSQL wire protocol and a subset of SQL using its own query and storage engines."
+original_languages = ["C"]
+original_stack = "PostgreSQL serves as the reference for SQL behavior and client compatibility."
+target_language = "Rust"
+scope = "Independent reimplementation"
+status = "Experimental"
+status_as_of = "2026-12-21"
+announced = "unknown"
+started = "unknown"
+completed = "unknown"
+rationale = "Use a small read-only Discourse forum as the first real workload for a general-purpose PostgreSQL-compatible database."
+methodology = "Build the parser, executor and storage engine in Rust. Compare each increment with a pinned PostgreSQL build and use the next failure in a Discourse dump restore to guide implementation."
+ai = "Confirmed AI-assisted"
+ai_notes = "The maintainer reported heavy AI involvement in development. The statement did not specify an agent workflow, tools or models."
+ai_sources = ["maintainer"]
+ai_models = []
+ai_tools = []
+compatibility = "PostgreSQL clients such as psql can connect. SQL support is partial, and Squeal uses its own on-disk format."
+verification = ["Differential testing", "Wire protocol tests", "Recovery tests"]
+verification_notes = "The project compares query results and output types with PostgreSQL, exercises client protocol behavior and checks persistence across restarts. These tests were not independently rerun for this review."
+challenges = "Stored views must preserve the identities of source tables and columns across restarts. CREATE VIEW currently blocks a full Discourse restore."
+lessons = "Restoring tables and rows tests only part of compatibility. The same dump also exercises extensions, functions and views before the application can start."
+remaining = "Finish view support and the full dump restore, then run Discourse. Squeal currently accepts only local connections and serializes transactions under a database lock."
+repositories = ["https://github.com/ducks/squeal"]
+last_verified = "2026-12-21"
+featured = false
+
+[[sources]]
+id = "readme"
+title = "Squeal README"
+url = "https://github.com/ducks/squeal#readme"
+kind = "Primary"
+note = "Reviewed December 21, 2026. Documents the independent engine, compatibility tests, Discourse restore progress and local development limits."
+
+[[sources]]
+id = "maintainer"
+title = "Squeal maintainer statement on AI involvement"
+url = "https://github.com/ducks/squeal"
+kind = "Primary"
+note = "The maintainer directly confirmed heavy AI involvement during catalog review on December 21, 2026. The link identifies the project. The disclosure was made in review."
+
+[[outcomes]]
+category = "Other"
+description = "The project reports that 768 captured Discourse tables and sequences and 6,302 rows matched PostgreSQL across a restart."
+evidence = "Reported measurement"
+context = "This check covered the captured catalog and rows. A complete dump restore and application startup remained outstanding."
+sources = ["readme"]
