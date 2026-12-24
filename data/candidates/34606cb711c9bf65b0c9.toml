@@ -1,0 +1,5 @@
+schema_version = 1
+title = "Paperback"
+url = "https://quin.fyi/posts/paperback-rust.html"
+note = "Lobsters, December 23, 2026. The author describes moving the ebook reader core from C++ to Rust, then removing the remaining C++. Review the stages and development methods separately."
+state = "Needs review"

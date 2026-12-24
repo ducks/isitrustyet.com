@@ -1,0 +1,5 @@
+schema_version = 1
+title = "Dardo"
+url = "https://github.com/manurueda/dardo"
+note = "Hacker News, December 23, 2026. The README identifies Freefall as the original Swift and Python application rewritten in Rust for macOS. Review as an independent reimplementation. The submission headline compares it with Skydive."
+state = "Needs review"

@@ -1,3 +1,12 @@
 # Explicitly invoked research only; matches become unpublished leads.
-keywords = ["rust", "rewrite", "migration"]
-feeds = ["https://blog.gitbutler.com/rss/"]
+keywords = ["rust", "rewrite", "migration", "reimplementation"]
+feeds = [
+    # Community submissions
+    "https://news.ycombinator.com/rss",
+    "https://lobste.rs/t/rust.rss",
+    # First-party engineering blogs
+    "https://blog.gitbutler.com/rss/",
+    "https://blog.cloudflare.com/rss/",
+    "https://github.blog/engineering/feed/",
+    "https://engineering.fb.com/feed/",
+]
