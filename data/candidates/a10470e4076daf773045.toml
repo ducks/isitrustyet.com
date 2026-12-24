@@ -1,0 +1,5 @@
+schema_version = 1
+title = "bcachefs"
+url = "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089"
+note = "Lobsters, December 23, 2026. Kent Overstreet reports converting the filesystem to Rust with C remaining in vendored shims. Check the repository scope and release status before classifying completion."
+state = "Needs review"

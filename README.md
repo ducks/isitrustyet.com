@@ -72,15 +72,19 @@ cargo run --bin maintain -- validate
 cargo run --bin maintain -- stats
 cargo run --bin maintain -- stale --as-of 2027-06-10 --days 180
 cargo run --bin maintain -- links
-cargo run --bin maintain -- discover-feeds --config discovery.toml
+cargo run --bin maintain -- discover-feeds --config discovery.toml --out artifacts/feed-review
 cargo run --bin maintain -- discover https://example.org/source --title 'Research lead'
 cargo run --bin maintain -- import docs/candidate-example.toml
 cargo run --bin maintain -- propose edited-existing-record.toml
 make export
 ```
 
-Network commands are explicit. Feed discovery matches configurable keywords and
-creates **unpublished** leads. Import accepts candidate TOML, never auto-publishes.
+Network commands are explicit. Feed discovery checks the Hacker News front page,
+Lobsters Rust tag and engineering blogs listed in discovery.toml. It searches
+current feed titles and summaries for any configured keyword. Older submissions
+may have dropped out of the feeds. The command above stages **unpublished** leads
+in artifacts/feed-review for comparison against existing sources and candidates.
+Use the import command with a selected file to retain it in data/candidates. Import accepts candidate TOML, never auto-publishes.
 `propose` emits before/proposed JSON for an existing stable ID. Neither command
 updates `data/migrations`. Link checks use bounded responses/timeouts, validate
 public addresses and redirects, and never refresh verification dates. A 403 or
